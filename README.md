@@ -125,4 +125,4 @@
 
 ## Lizenz
 
-Alle Rechte vorbehalten. © 2022–2024 [trivial.xyz](https://trivial.xyz)
+Alle Rechte vorbehalten.
